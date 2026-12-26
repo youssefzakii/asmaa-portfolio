@@ -34,7 +34,7 @@
     ? `<img src="${esc(P.photo)}" alt="${esc(P.name)}" onerror="this.parentNode.textContent='${initials(P.name)}'">`
     : initials(P.name);
   if (P.cvLink) {
-    $("cvBtn").href = P.cvLink;
+    $("cvBtn").href = encodeURI(P.cvLink);   // handles spaces in the filename
     $("cvBtn").setAttribute("download", P.cvLink.split("/").pop());   // download instead of navigating away
   } else $("cvBtn").remove();
 

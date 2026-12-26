@@ -13,7 +13,7 @@ const PORTFOLIO = {
   status: "Currently designing at ElRaeda",  // badge above your name ("" hides it)
   photo: "assets/profile.jpg",              // put your photo in /assets ("" = initials)
   email: "asmaamohamedzaki631@gmail.com",
-  cvLink: "assets/Asmaa-Mohamed-Zaki-Resume-2026.pdf",   // file must be inside portfolio/assets ("" hides the CV button)
+  cvLink: "assets/Asmaaa Mohamed Zaki - Resume 2026.pdf",   // file must be inside portfolio/assets ("" hides the CV button)
   headline: "I design solutions that bridge the gap between user needs and business goals.I specialize in transforming complex business challenges into seamless, intuitive, and visually captivating experiences.",
 
   /* ---------- 2. ABOUT ME ---------- */
