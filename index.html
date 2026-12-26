@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <meta name="description" content="UI/UX Designer portfolio" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a href="#top" class="logo" id="logo"></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle dark / light mode">◐</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-meta reveal">
+        <div class="avatar" id="avatar"></div>
+        <div>
+          <p class="badge" id="badge"></p>
+          <p class="muted" id="meta"></p>
+        </div>
+      </div>
+      <h1 class="reveal"><span id="heroName"></span><br /><span class="accent" id="heroRole"></span></h1>
+      <p class="lead reveal" id="headline"></p>
+      <div class="cta reveal">
+        <a class="btn primary" href="#work">View my work →</a>
+        <a class="btn" id="cvBtn" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <p class="eyebrow">01 — About me</p>
+      <div class="about-grid">
+        <div class="reveal">
+          <div id="aboutText"></div>
+          <div class="chips" id="skills"></div>
+        </div>
+        <div class="reveal">
+          <h3 class="sub">Experience</h3>
+          <ul class="exp" id="experience"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="work">
+      <p class="eyebrow">02 — Selected work</p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="projects"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <p class="eyebrow">03 — Contact</p>
+      <h2 class="reveal">Let's build something<br /><span class="accent">people need.</span></h2>
+      <a class="email reveal" id="emailLink"></a>
+      <div class="socials reveal" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span id="footer"></span></footer>
+
+  <!-- PRESENTATION VIEWER -->
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewerTitle" hidden>
+    <div class="viewer-bar">
+      <strong id="viewerTitle"></strong>
+      <div class="viewer-actions">
+        <button id="viewerPrev" aria-label="Previous project">←</button>
+        <button id="viewerNext" aria-label="Next project">→</button>
+        <a id="viewerOpen" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <button id="viewerClose" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <iframe id="viewerFrame" title="Project presentation"></iframe>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
