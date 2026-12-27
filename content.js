@@ -41,14 +41,15 @@ const PORTFOLIO = {
   /* coverTitle: big text shown on the card cover when there is no image (Arabic works) */
   projects: [
     {
-      title: "Generation Information with AI",
-      coverTitle: "Turning volunteering data into foresight",
-      category: "AI & Data",
-      year: "2025",
-      description: "A web platform that reads volunteering data and helps its team explain the past, estimate the future and act on both.",
-      tags: ["AI", "Data Viz", "English & Arabic"],
-      image: "assets/ai.jpeg",
-      presentation: "projects/Generative AI.html"
+      title: "Seen: Learning Arabic Through Play",
+      coverTitle: "العربية مع سين",
+      category: "EdTech",
+      year: "",
+      description: "An Arabic learning experience for children built on stories they watch, read and play with.",
+      tags: ["Gamification", "Kids", "RTL"],
+      image: "assets/سين.jpeg",
+      imagePosition: "65% center",
+      presentation: "projects/Seen_Arabic_Case_Study_optimized.html"
     },
     {
       title: "Volunteering Impact Platform",
@@ -60,6 +61,27 @@ const PORTFOLIO = {
       image: "assets/تطوع.jpeg",
       imagePosition: "center top",
       presentation: "projects/Platform_Presentation.html"
+    },
+    {
+      title: "Red Sea Tech & Innovation Summit 2027",
+      coverTitle: "قمة البحر الأحمر للتقنية والابتكار",
+      category: "Website",
+      year: "",
+      description: "A bilingual conference website for a Jeddah tech summit, designed around visitors deciding whether the event is worth the trip.",
+      tags: ["Event Website", "Arabic & English", "Saudi Identity"],
+      image: "assets/بحر.jpeg",
+      imagePosition: "65% center",
+      presentation: "projects/RSTIS-2027-Asmaa-Zaki.html"
+    },
+    {
+      title: "Generation Information with AI",
+      coverTitle: "Turning volunteering data into foresight",
+      category: "AI & Data",
+      year: "2025",
+      description: "A web platform that reads volunteering data and helps its team explain the past, estimate the future and act on both.",
+      tags: ["AI", "Data Viz", "English & Arabic"],
+      image: "assets/ai.jpeg",
+      presentation: "projects/Generative AI.html"
     },
     {
       title: "Ta'allam: Designing for Saudi Users",
